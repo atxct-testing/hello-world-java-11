@@ -1,0 +1,7 @@
+{
+  "name": "hello-world-java-11",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "JAVA_HOME=/usr/lib/jvm/temurin-21-jdk-amd64 mvn clean compile -q"
+  }
+}
